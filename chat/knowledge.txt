@@ -1,0 +1,66 @@
+- How much does an AI agent cost? AI agent pilots start from $3,000 and go live in 3 weeks. Production agents start from $7,500 (6 to 10 weeks), and multi-agent systems from $15,000. A free scoping call gives you a fixed quote.
+- How much does SaaS development or an MVP cost? SaaS packages start from $8K for an MVP and $15K for Growth. A dedicated team is $5K per month.
+- How much does a mobile app cost? A simple app with 5 to 8 screens starts around ₹3 to 5 lakh. Complex apps with a backend and payments run roughly ₹8 to 20 lakh or more.
+- How much does a website cost? Website prices depend on pages, content and integrations. Send us a short brief and we will reply with a price range within 48 hours.
+- How can I contact you? Call or WhatsApp +91 82196 58223, or email contact@avologypro.com. We reply within 48 hours.
+- Where is your office located? Our India HQ is at C-127, Phase-8, Industrial Area, Sector 73, SAS Nagar, Punjab 160071.
+- What are your working hours? We work 8 AM to 12 PM EST and 10 AM to 7 PM IST, with at least 4 hours of daily overlap with US Eastern time.
+- What services do you offer? We build AI agents, SaaS products, custom software, web apps and mobile apps. We also handle UI/UX design, e-commerce, SEO and branding.
+- Which industries do you work with? Retail, healthcare, fintech, real estate, logistics and education, plus on-demand apps such as grocery, food delivery and travel.
+- Which technologies do you use? React, Next.js, Vue.js, Angular, Node.js, Laravel, Python, Flutter, React Native, Swift, Kotlin, Shopify, WordPress and AWS, along with OpenAI and Claude for AI work.
+- Who is Avology? Avology Technologies was founded in Mohali, Punjab in 2015. A team of 60+ serves clients in 24+ countries, led by founder and CEO Manav Sharma.
+- Can I see your portfolio? Recent projects include Booostr, SalesforceHub, CN1 Fragrance and Growing Wild Manhattan Beach.
+- Do you sign an NDA? Yes. We sign an NDA before we discuss your project.
+- Do you offer support and maintenance after launch? Yes. AI agent support plans start from $499 a month, and we offer monthly support for other products.
+- How do I start a project? Book a free 30-minute scoping call. We agree on goals, then prepare a scope, a timeline and a price range.
+- Who owns the code? You own the full source code and IP from day one.
+
+Pages on the website:
+- AI Agent Development: We build agents that connect to your CRM, helpdesk and data, then take action. Start with a fixed-price pilot that goes live in three weeks. (ai-agent-development.html)
+- Custom SaaS Development: Multi-tenant products with billing, integrations and AI built in, so you can launch in weeks and grow without a rebuild. (custom-saas-development.html)
+- SaaS MVP Development: Turn your SaaS idea into a market-ready product. We plan, design, build and launch it in 8 to 12 weeks. (saas-mvp-development.html)
+- Custom Software Development: From enterprise applications to tailored platforms, we build scalable software for your operations and your growth. (custom-software-development.html)
+- Web App Development: Responsive, scalable web applications, from custom platforms to complex business systems. (web-app-development.html)
+- Mobile App Development: Native iOS, native Android and Flutter apps, designed with care and built to scale. (mobile-app.html)
+- Blockchain Development: Smart contracts, decentralized apps and private ledgers, planned around a real business need. (blockchain-development.html)
+- Cryptocurrency Development: Tokens, wallets and exchange platforms with security considered at every step. (cryptocurrency-development.html)
+- UI/UX Design: Research-led UI/UX for web and mobile that reduces friction and turns visitors into customers. (ui-ux-design.html)
+- Web Development: Custom development in React, Next.js and Laravel, built to load fast and be easy to update. (web-development.html)
+- SEO and Marketing: Search, paid ads and content that work together to bring you customers. (seo.html)
+- Branding: Logos, brand guidelines, visual systems and messaging that work together. (branding.html)
+- E-commerce Development: Stores on Shopify, WooCommerce, Magento or a custom platform, with checkout designed to lose fewer customers. (e-commerce.html)
+- OpenAI & Anthropic Claude: We add leading language models to your product and workflows, with testing, guardrails and cost control. (openai-anthropic-claude.html)
+- AWS and Cloud: Scalable AWS architecture and DevOps, from the first server to automated deployment. (aws.html)
+- Python: Backends, machine learning and automation in a language built for clear code. (python.html)
+- React and Next.js: Component-based interfaces with server rendering for speed and search visibility. (react-next-js.html)
+- Vue.js: Lightweight, approachable frontends for products and internal tools. (vue-js.html)
+- Angular: Structured frontends for enterprise teams and long-lived products. (angular.html)
+- TypeScript: Typed JavaScript that catches errors before your users do. (typescript.html)
+- HTML5 and CSS3: Semantic markup and modern layout that load fast and work for everyone. (html-css.html)
+- Node.js: REST APIs, microservices and live features in JavaScript, front to back. (nodejs.html)
+- Laravel: CMS, ERP and data-heavy web applications on PHP's most popular framework. (laravel-php-development.html)
+- PHP: New builds, upgrades and dependable care for existing PHP applications. (php.html)
+- Flutter: Cross-platform iOS and Android apps with a consistent, polished interface. (flutter.html)
+- React Native: JavaScript-based native apps that share skills and code with your web product. (react-native.html)
+- iOS: Full access to Apple's platform, from Face ID to HealthKit. (ios.html)
+- Android: Jetpack Compose, Material design and dependable performance across devices. (android.html)
+- Shopify: Custom themes, apps and migrations for brands that sell online. (shopify.html)
+- Magento: Flexible stores with multiple brands, regions and pricing rules. (magento.html)
+- WordPress: Custom themes, plugins and WooCommerce stores without the clutter. (wordpress.html)
+- Drupal: Structured, secure websites for organizations with many editors and pages. (drupal.html)
+- MongoDB: A NoSQL database for products whose data changes shape as they grow. (mongodb-development.html)
+- PostgreSQL and MySQL: PostgreSQL and MySQL with ACID compliance for data that must be right. (postgresql-mysql.html)
+- Firebase and Supabase: Real-time data, sign-in, storage and serverless functions, ready to use. (firebase-supabase-development.html)
+- Retail Software Solutions: Inventory, loyalty and customer data in one place, online and in store. (retail.html)
+- Healthcare Software Solutions: Telemedicine, patient portals and hospital systems planned around privacy from the start. (healthcare.html)
+- Fintech Software Solutions: Payments, wallets and dashboards with security and audit trails designed in. (fintech.html)
+- Real Estate & Proptech: Listing portals, agent CRMs and rent management for modern property businesses. (real-estate-proptech.html)
+- Logistics & Transportation: Fleet, warehouse and last-mile tools that show where things are and what comes next. (logistics.html)
+- Education Software Solutions: Learning platforms, virtual classrooms and student management that are simple to use. (education.html)
+- Grocery App Development: Ordering, picking and delivery tools for local stores and chains. (grocery-app.html)
+- Food Delivery App Development: Three connected apps with live tracking, payments and order control. (food-delivery.html)
+- Travel App Development: Booking engines, hotel systems and travel apps for modern guests. (travel.html)
+- Handyman Service App: Booking, scheduling and payments for home service businesses. (handyman-app.html)
+- Fitness & Wellness: Gym management, training plans and wellness marketplaces. (fitness-wellness.html)
+- Social Network Development: Feeds, chat and moderation tools for communities with a shared interest. (social-network.html)
+- Jobs Marketplace: Listings, applications and hiring tools for employers and candidates. (jobs-marketplace.html)
